@@ -1,0 +1,79 @@
+/* Background */
+body {
+    background: linear-gradient(135deg, #dbeafe, #f8fafc);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Title */
+h1 {
+    font-weight: bold;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Summary Cards */
+.income-card {
+    background: #22c55e;
+    color: white;
+}
+
+.expense-card {
+    background: #ef4444;
+    color: white;
+}
+
+.balance-card {
+    background: #2563eb;
+    color: white;
+}
+
+/* Add Transaction Box */
+form {
+    margin-top: 10px;
+}
+
+.btn-primary {
+    background: #2563eb;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+/* Table */
+table {
+    margin-bottom: 0;
+}
+
+thead {
+    background: #2563eb;
+    color: white;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    h1{
+        font-size:30px;
+    }
+
+    .card{
+        margin-bottom:15px;
+    }
+
+}
